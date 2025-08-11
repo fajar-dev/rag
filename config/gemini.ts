@@ -8,10 +8,10 @@ export interface GeminiConfig {
 }
 
 const gemini: GeminiConfig = {
-  apiKey: env.get('OPENAI_API_KEY') as string,
-  embedModel: env.get('OPENAI_EMBEDDING_MODEL', 'text-embedding-3-small'),
-  chatModel: env.get('OPENAI_CHAT_MODEL', 'gpt-3.5-turbo-0125'),
-  temperature: Number(env.get('OPENAI_TEMPERATURE', '0.2')),
+  apiKey: env.get('GOOGLE_API_KEY') as string,
+  embedModel: env.get('GEMINI_EMBEDDING_MODEL', 'gemini-embedding-001'),
+  chatModel: env.get('GEMINI_CHAT_MODEL', 'gemini-2.0-flash'),
+  temperature: Number(env.get('OPENAI_TEMPERATURE', '0')),
 }
 
 export default gemini

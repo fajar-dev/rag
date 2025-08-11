@@ -15,9 +15,12 @@
   },
   "imports": {
     "#controllers/*": "./app/controllers/*.js",
+    "#dtos/*": "./app/dtos/*.js",
+    "#interfaces/*": "./app/interfaces/*.js",
     "#utils/*": "./app/utils/*.js",
     "#helpers/*": "./app/helpers/*.js",
     "#exceptions/*": "./app/exceptions/*.js",
+    "#serializers/*": "./app/serializers/*.js",
     "#models/*": "./app/models/*.js",
     "#mails/*": "./app/mails/*.js",
     "#services/*": "./app/services/*.js",
